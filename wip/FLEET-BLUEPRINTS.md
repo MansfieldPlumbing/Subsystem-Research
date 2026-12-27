@@ -1,4 +1,6 @@
-﻿# Fleet blueprints — device-loop build plans (2026-07-02, verified against live code)
+﻿> Dated record, July 2, 2026. Plans and statuses are from then, not today. For the Razr+ and its DSP see `src/runspace/Dpx/README.md`; current model work is in PowerML.
+
+# Fleet blueprints — device-loop build plans (2026-07-02, verified against live code)
 
 Baseline to beat: razr CPU decode 2.45 tok/s. Measured GPU q4 ceiling (D3D12, this box): MLP up-proj 21.9x, qkv 2.7x.
 The phone died on per-call weight re-upload churn (GpuVulkan.GemmQ4 vkMapMemory+Marshal.Copy every call); AHB deletes it.
