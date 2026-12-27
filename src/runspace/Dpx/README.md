@@ -1,5 +1,9 @@
 # DPX — High-Performance Neural Engine Architecture
 
+> Prior work from July 2026, kept for reference. Current model work is in PowerML, and its Hexagon and native code comes from PSC.
+>
+> **The Razr+ 2024 and its DSP.** Notes from July 2 and 3, 2026 (commits `320b4f0` and `4d4a194`, and the comment in `src/runspace/AndroidManifest.xml`) say that this phone refuses apps the DSP. A probe on December 27, 2026 replaces them: on that phone (SM8635, Hexagon V73) an app's unsigned DSP session opened and was granted 4,194,304 bytes of fast memory in one page.
+
 ## Core Architectural Doctrine: "Contracts Are All You Need"
 
 At pipeline initialization (boot), Node $B$ (Consumer) receives a static **Capability Contract** from Node $A$ (Producer):
@@ -15,7 +19,7 @@ Node $B$ queries or waits on Node $A$'s fence directly on the GPU hardware (`ID3
 
 ## 1 Layer = 1 Autonomous Pipeline Node
 
-In a 28-layer model (like Gemma 4 E2B), **Layer 0, Layer 1, Layer 2 ... Layer 27 are 28 distinct autonomous Nodes**.
+In a 28-layer model, **Layer 0, Layer 1, Layer 2 ... Layer 27 are 28 distinct autonomous Nodes**. Gemma 4 E2B, which this page used to name as the example, has 35 layers by its model file; `DpxDecoder.cs` still makes 28 nodes.
 
 ### Node Architecture Specification
 

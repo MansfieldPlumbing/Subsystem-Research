@@ -1,5 +1,7 @@
 # QNN HTP context-binary — home-roll feasibility (banked findings)
 
+> Dated record, summer 2026. PowerML and PSC now write Hexagon code directly, without QNN or its context binaries. For the order of 1-bit and 2-bit weights in the matrix unit, see PowerML's `yue2/phone-test/low-bit/README.md`.
+
 Empirical (dissecting `AnythingV5/vae_encoder_8gen1.bin`, a real QAIRT-2.28 conversion) + a deep-research
 pass over primary sources (ORT QNN EP code, ExecuTorch, llama.cpp QNN PR #12063, Qualcomm AI Hub docs).
 **The container is boring; the weights are not.** Honest verdict below.

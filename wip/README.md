@@ -1,5 +1,7 @@
 # wip/ — the workshop (clone-and-rebuild sovereignty)
 
+> Dated record, July 2026. The statuses below are from then. Current Android work is in the Subsystem repository, and current model and Hexagon work is in PowerML and PSC, which write DSP code directly, without QNN.
+
 Parked scattered projects so **the whole system lives in one repo**: a fresh `git clone` plus the
 re-derivable data is enough to rebuild everything. These are **not yet integrated** into the `ss` build;
 each is staged here until it is folded into `src/` (the dpx pattern: vendor → mount → absorb) or, once
